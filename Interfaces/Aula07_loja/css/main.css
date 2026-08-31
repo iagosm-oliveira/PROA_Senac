@@ -1,0 +1,195 @@
+@import url("https://fonts.googleapis.com/css2?family=Cal+Sans&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.foto_fundo {
+  position: relative;
+  width: 90%;
+  height: 600px;
+  margin: auto;
+  background-image: url(../img/guitarra_fundo_body.jpeg);
+  background-size: cover;
+}
+
+main {
+  position: relative;
+  width: 90%;
+  height: 700px;
+  margin: auto;
+  background-color: blue;
+}
+
+.header_menu {
+  position: relative;
+  width: 100%;
+  height: 170px;
+  background-image: url(../img/guitarras_header.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: right;
+  align-items: center;
+}
+
+.navegacao_menu {
+  position: relative;
+  background-color: #fff;
+  width: 600px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 80px;
+  margin-right: 50px;
+}
+
+.navegacao_menu a {
+  color: #6a4a48;
+  text-decoration: none;
+  text-align: center;
+  width: 100%;
+  padding: 8px 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navegacao_menu a:hover {
+  background-color: #6a4a48;
+  color: white;
+  transition: all 0.2s;
+}
+
+.fundo_vermelho {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  background-color: #ba1221;
+  display: flex;
+  flex-direction: row;
+  align-items: top;
+  justify-content: space-around;
+}
+
+.div_texto {
+  position: relative;
+  background-color: #ba8a8a;
+  width: 45%;
+  height: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  justify-content: space-around;
+  margin: 20px 30px 0 50px;
+}
+
+.div_texto h3 {
+  position: relative;
+  font-size: 23px;
+}
+
+.div_img {
+  position: relative;
+  background-color: red;
+  width: 45%;
+  height: 340px;
+  margin: 20px 50px 0 30px;
+}
+
+.div_img img {
+  width: 100%;
+  height: 100%;
+}
+
+.card {
+  background-color: #fff;
+  padding: 4%;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+}
+
+.violao {
+  display: flex;
+}
+
+.card p {
+  color: red;
+}
+
+.mapa {
+  display: flex;
+  border-top: #ca9490 20px solid;
+  border-bottom: #ca9490 20px solid;
+  background-color: rgb(165, 91, 56);
+  padding-top: 30px;
+  padding: 50px;
+  gap: 20px;
+}
+
+.mapa iframe {
+  width: 150%;
+}
+
+.texto_mapa {
+  background-color: #ca9490;
+  padding: 40px;
+  color: white;
+}
+
+.contato {
+  padding: 3%;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+}
+
+input {
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px;
+}
+
+.redes img {
+  width: 100px;
+}
+
+.contato {
+  display: flex;
+  border-bottom: #ca9490 20px solid;
+  border-right: #ca9490 20px solid;
+}
+
+.redes {
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+footer {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  color: white;
+  background-color: black;
+}

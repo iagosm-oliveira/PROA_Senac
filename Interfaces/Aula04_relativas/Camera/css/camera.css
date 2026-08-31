@@ -1,0 +1,56 @@
+* {
+    position: relative;
+}
+
+.topo {
+    text-align: center;
+    width: 100%;
+    background-color: #099;
+    height: 150px;
+    font-size: 500%;
+}
+
+.le {
+    background-color: #69f;
+    float: left;
+    width: 10%;
+    height: 800px;
+}
+
+.conteudo {
+    float: left;
+    width: 75%;
+    background-color: #888;
+    height: 800px;
+}
+
+.ld {
+    width: 15%;
+    float: left;
+    background-color: #69f;
+    height: 800px;
+}
+
+.ld div{
+    background-color: #FFF;
+    height: 150px;
+    margin: 8px;
+}
+
+.rodape {
+    clear: left;
+    width: 100%;
+    height: 40px;
+    background-color: #08f;
+}
+
+.cam {
+    position: absolute;
+    bottom: 120px;
+    right: 260px;
+    width: 250px;
+    height: 150px;
+    background-image: url(../img/camera.jpg);
+    background-size: cover;
+    background-position: center;
+}
