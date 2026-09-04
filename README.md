@@ -1,14 +1,8 @@
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="./Interfaces/Aula01_html/images/PROA.png" alt="Logo Instituto PROA" height="180">
-    </td>
-    <td width="60"></td>
-    <td align="center">
-      <img src="./Interfaces/Aula01_html/images/SENAC.png" alt="Logo Senac" height="180">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./Interfaces/Aula01_html/images/PROA.png" alt="Logo Instituto PROA" height="180">
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./Interfaces/Aula01_html/images/SENAC.png" alt="Logo Senac" height="180">
+</p>
 
 # PROA — Formação em Tecnologia
 
