@@ -1,0 +1,287 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f4f4;
+}
+
+.foto_fundo {
+  width: 100%;
+  min-height: 100vh;
+  background-image: url("./assets/img/guitarra_fundo_body.jpeg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: top center;
+}
+
+main {
+  width: 80%;
+  max-width: 1100px;
+  margin: 0 auto;
+  background-color: #fff;
+}
+
+.header_menu {
+  width: 100%;
+  height: 190px;
+  background-image: url("./assets/img/guitarras_header.jpeg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 20px 35px;
+}
+
+.navegacao_menu {
+  background-color: #fff;
+  width: 540px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.navegacao_menu a {
+  color: #6a4a48;
+  text-decoration: none;
+  text-align: center;
+  flex: 1;
+  padding: 8px 6px;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.navegacao_menu a:hover {
+  background-color: #6a4a48;
+  color: #fff;
+}
+
+.fundo_vermelho {
+  width: 100%;
+  background-color: #ba1221;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 30px 40px;
+}
+
+.div_texto {
+  background-color: #ba8a8a;
+  color: #fff;
+  flex: 1;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+}
+
+.div_texto h3 {
+  font-size: 22px;
+}
+
+.div_texto p {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.div_img {
+  flex: 1;
+}
+
+.div_img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.violao {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  padding: 28px 24px;
+  background-color: #fff;
+}
+
+.card {
+  background-color: #fff;
+  padding: 12px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  max-height: 150px;
+  object-fit: contain;
+}
+
+.card h3 {
+  font-size: 12px;
+  font-weight: 500;
+  margin: 10px 0 6px;
+  color: #333;
+}
+
+.card p {
+  color: #ba1221;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.mapa {
+  display: flex;
+  border-top: 16px solid #ca9490;
+  border-bottom: 16px solid #ca9490;
+  background-color: rgb(165, 91, 56);
+  padding: 36px;
+  gap: 24px;
+}
+
+.mapa iframe {
+  flex: 1.2;
+  min-height: 300px;
+  border: 0;
+}
+
+.texto_mapa {
+  flex: 1;
+  background-color: #ca9490;
+  padding: 32px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+}
+
+.texto_mapa h2 {
+  font-size: 22px;
+}
+
+.texto_mapa p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.contato {
+  padding: 32px 40px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  background-color: #fff;
+  border-bottom: 16px solid #ca9490;
+}
+
+.contato form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.contato label {
+  font-size: 13px;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.contato input,
+.contato textarea {
+  padding: 10px;
+  margin-bottom: 14px;
+  border: 1px solid #999;
+  border-radius: 3px;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.contato button {
+  padding: 10px;
+  cursor: pointer;
+  background-color: #eee;
+  border: 1px solid #888;
+  border-radius: 3px;
+  font-family: inherit;
+}
+
+.contato button:hover {
+  background-color: #ddd;
+}
+
+.msg_enviada {
+  margin-top: 10px;
+  color: #15803d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.redes {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+
+.redes h3 {
+  color: #1e3a8a;
+  font-size: 17px;
+}
+
+.redes_icones {
+  display: flex;
+  gap: 12px;
+}
+
+.redes_icones img {
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+}
+
+footer {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 4px;
+  color: #fff;
+  background-color: #000;
+  font-size: 13px;
+}
+
+.footer_redes {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.footer_redes img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  main {
+    width: 96%;
+  }
+  .fundo_vermelho,
+  .mapa,
+  .contato {
+    flex-direction: column;
+  }
+  .violao {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
