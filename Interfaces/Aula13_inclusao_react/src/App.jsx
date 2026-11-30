@@ -1,19 +1,17 @@
-import Navbar from './components/Navbar'
-import Hero from './components/Hero'
+import Topo from './components/Topo'
 import Temas from './components/Temas'
-import Denuncia from './components/Denuncia'
-import Footer from './components/Footer'
+import Destaque from './components/Destaque'
+import Fechamento from './components/Fechamento'
 
 export default function App() {
   return (
-    <div className="app">
-      <Navbar />
+    <>
+      <Topo />
       <main>
-        <Hero />
         <Temas />
-        <Denuncia />
+        <Destaque />
+        <Fechamento />
       </main>
-      <Footer />
-    </div>
+    </>
   )
 }
